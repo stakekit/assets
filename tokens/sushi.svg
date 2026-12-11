@@ -1,4 +1,6 @@
-<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+<circle cx="100" cy="100" r="100" fill="#1C1F26"/>
+<svg x="41.92" y="41.92" width="116.17" height="116.17" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
 <g clip-path="url(#clip0_2017_2534)">
 <mask id="mask0_2017_2534" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
 <path d="M24 0H0V24H24V0Z" fill="white"/>
@@ -32,4 +34,5 @@
 <rect width="24" height="24" fill="white"/>
 </clipPath>
 </defs>
+</svg>
 </svg>

@@ -1,4 +1,6 @@
-<svg width="2622" height="2622" viewBox="0 0 2622 2622" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+<circle cx="100" cy="100" r="100" fill="#FFFFFF"/>
+<svg x="37.94" y="37.94" width="124.12" height="124.12" viewBox="0 0 2622 2622" fill="none" xmlns="http://www.w3.org/2000/svg">
 <g clip-path="url(#clip0_2535_232)">
 <path d="M287 821V1801C287 1864 320 1921 375 1953L1224 2443C1278 2474 1345 2474 1399 2443L2248 1953C2302 1922 2336 1864 2336 1801V821C2336 758 2303 701 2248 669L1399 179C1345 148 1278 148 1224 179L375 669C321 700 288 758 288 821H287Z" fill="#213147"/>
 <path d="M1496 1501L1375 1833C1372 1842 1372 1852 1375 1862L1583 2433L1824 2294L1535 1501C1528 1483 1503 1483 1496 1501Z" fill="#12AAFF"/>
@@ -13,4 +15,5 @@
 <rect width="2500" height="2500" fill="white" transform="translate(61 61)"/>
 </clipPath>
 </defs>
+</svg>
 </svg>

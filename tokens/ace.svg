@@ -1,6 +1,6 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="200px" height="200px" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+<circle cx="100" cy="100" r="100" fill="#1C1F26"/>
+<svg x="36.16" y="35.16" width="127.68" height="127.68" xmlns="http://www.w3.org/2000/svg" version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 200 200">
 <g><path style="opacity:1" fill="#f3f3f3" d="M 126.5,67.5 C 120.905,67.6569 115.238,67.3235 109.5,66.5C 106.108,60.7196 102.941,54.7196 100,48.5C 99.1482,49.5707 98.3149,50.5707 97.5,51.5C 91.3679,53.3813 85.7012,53.3813 80.5,51.5C 86.7316,38.7036 93.2316,26.0369 100,13.5C 109.116,31.399 117.95,49.399 126.5,67.5 Z"/></g>
 <g><path style="opacity:1" fill="#e7e7e6" d="M 80.5,51.5 C 85.7012,53.3813 91.3679,53.3813 97.5,51.5C 90.7698,65.9605 83.7698,80.2939 76.5,94.5C 70.674,94.1956 65.0074,94.1956 59.5,94.5C 66.2302,80.0395 73.2302,65.7061 80.5,51.5 Z"/></g>
 <g><path style="opacity:1" fill="#e3e2e2" d="M 109.5,66.5 C 115.238,67.3235 120.905,67.6569 126.5,67.5C 131.675,76.5157 136.341,85.849 140.5,95.5C 134.925,94.5476 129.259,94.2143 123.5,94.5C 118.325,85.4843 113.659,76.151 109.5,66.5 Z"/></g>
@@ -14,4 +14,5 @@
 <g><path style="opacity:1" fill="#c4c3c2" d="M 109.5,131.5 C 115.143,131.682 120.81,132.016 126.5,132.5C 132.072,142.642 137.405,152.975 142.5,163.5C 136.925,164.452 131.259,164.786 125.5,164.5C 119.897,153.627 114.563,142.627 109.5,131.5 Z"/></g>
 <g><path style="opacity:1" fill="#bbbbbb" d="M 74.5,162.5 C 70.784,170.933 66.784,179.267 62.5,187.5C 45.8333,188.833 29.1667,188.833 12.5,187.5C 14.7058,182.921 17.0391,178.421 19.5,174C 30.1667,173.667 40.8333,173.333 51.5,173C 53.3068,169.885 54.9735,166.719 56.5,163.5C 62.6932,165.109 68.6932,164.775 74.5,162.5 Z"/></g>
 <g><path style="opacity:1" fill="#bbbbbb" d="M 142.5,163.5 C 144.027,166.719 145.693,169.885 147.5,173C 158.515,173.168 169.515,173.668 180.5,174.5C 182.706,179.079 185.039,183.579 187.5,188C 170.833,188.667 154.167,188.667 137.5,188C 133.359,180.218 129.359,172.385 125.5,164.5C 131.259,164.786 136.925,164.452 142.5,163.5 Z"/></g>
+</svg>
 </svg>
