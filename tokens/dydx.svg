@@ -1,4 +1,6 @@
-<svg width="183" height="183" viewBox="0 0 183 183" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+<circle cx="100" cy="100" r="100" fill="#1C1F26"/>
+<svg x="2.83" y="2.07" width="194.34" height="194.34" viewBox="0 0 183 183" fill="none" xmlns="http://www.w3.org/2000/svg">
 <path d="M116.379 38L41 145.991H64.1429L139.912 38H116.379Z" fill="white"/>
 <path d="M66.5537 38L88.7323 69.8214L77.1609 87.1786L42.9287 38H66.5537Z" fill="url(#paint0_linear)"/>
 <path d="M118.625 146L94.0357 110.804L105.607 93.9286L141.768 146H118.625Z" fill="url(#paint1_linear)"/>
@@ -12,4 +14,5 @@
 <stop offset="1" stop-color="#6966FF" stop-opacity="0.36"/>
 </linearGradient>
 </defs>
+</svg>
 </svg>

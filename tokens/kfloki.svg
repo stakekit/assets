@@ -1,6 +1,6 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- Generator: Adobe Illustrator 26.0.1, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
-<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+<svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+<circle cx="100" cy="100" r="100" fill="#1C1F26"/>
+<svg x="43.26" y="43.26" width="113.48" height="113.48" version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
 	 viewBox="0 0 74.5 71.4" style="enable-background:new 0 0 74.5 71.4;" xml:space="preserve">
 <style type="text/css">
 	.st0{fill:#F4A427;}
@@ -100,4 +100,5 @@
 			c-0.3,0-0.7,0.1-1,0.1l-0.5,0.1h-0.2h-0.1h-0.1h-0.1c-0.5,0.1-1-0.3-1-0.8c-0.1-0.5,0.3-1,0.8-1c0.1,0,0.1,0,0.2,0"/>
 	</g>
 </g>
+</svg>
 </svg>
